@@ -60,10 +60,12 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-3. Install the project:
+3. Install the python dependencies:
+
+From the root directory run
 
 ```bash
-pip install -e .
+pip install -r requirements.txt
 ```
 
 4. Copy the example env files into place:
